@@ -1,0 +1,166 @@
+
+#starCanvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+
+  background: radial-gradient(
+    ellipse at bottom,
+    #1a0b2e 0%,
+    #0b032d 40%,
+    #000000 100%
+  );
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  overflow-x: hidden;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+}
+
+/* Fonts */
+h1, h2, .logo {
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* Navbar */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 8%;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: flex;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 1px;
+
+  padding: 8px 20px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background: rgba(157, 78, 221, 0.2);
+  box-shadow: 0 0 15px #9d4edd;
+}
+
+body {
+  cursor: none;
+}
+
+.cursor {
+  position: fixed;
+  width: 15px;
+  height: 15px;
+  background: #f72585;
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 99999; /* VERY HIGH */
+
+  box-shadow: 0 0 15px #f72585;
+}
+
+.about-contact {
+  padding: 100px 8%;
+}
+
+.about-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  margin-top: 50px;
+}
+
+.about-text {
+  flex: 1;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+.feedback-card {
+  flex: 1;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  padding: 35px;
+  border-radius: 20px;
+  border: 1px solid rgba(157,78,221,0.3);
+}
+
+.feedback-card h3 {
+  margin-bottom: 20px;
+  color: #f72585;
+}
+
+.feedback-card input,
+.feedback-card textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+.feedback-card button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(45deg,#7209b7,#3a0ca3);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.feedback-card button:hover {
+  box-shadow: 0 0 20px #9d4edd;
+}
+
+

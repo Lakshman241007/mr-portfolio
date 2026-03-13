@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Lakshman | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="loader">
+        <canvas id="loaderStars"></canvas>
+
+        <div class="loader-center">
+            <div class="loader-orbit">
+                <img src="img/logo.png" class="loader-logo" alt="Logo">
+                <div class="orbit-ring"></div>
+            </div>
+
+            <h1 class="loader-text">
+                <span id="launchText"></span>
+            </h1>
+        </div>
+    </div>
+
+
+    <div class="cursor"></div>
+    <!-- Navbar -->
+
+
+    <nav>
+        <div class="logo">LUCKY.IO</div>
+
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="builts.html">Projects</a></li>
+            <li><a href="vision.html">Vision</a></li>
+            <li><a href="AboutMe.html">About</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="img/logo.png" alt="Lakshman Logo" class="hero-logo">
+
+
+
+        <h1 class="hero-title">
+            Hi, I'm Lakshman
+            <span class="wave">
+                <picture>
+                    <source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.webp" type="image/webp">
+                    <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" alt="👋" width="32"
+                        height="32">
+                </picture>
+            </span>
+        </h1>
+
+        <p class="typing-text"> Frontend Developer in Progress 🚀 | Backend Development Underway 😇</p>
+        <button onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">
+            View Projects
+        </button>
+
+    </section>
+
+    <canvas id="starCanvas"></canvas>
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

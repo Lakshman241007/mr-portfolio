@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <link rel="stylesheet" href="about_style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script>
+        (function () {
+            emailjs.init("sTYp3Cf5WpomTg9L-");
+        })();
+    </script>
+
+</head>
+
+<body>
+    <div class="cursor"></div>
+    <!-- Navbar -->
+
+    <nav>
+        <div class="logo">LUCKY.IO</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="builts.html">Builts</a></li>
+            <li><a href="vision.html">vision</a></li>
+            <li><a href="AboutMe.html">About</a></li>
+        </ul>
+    </nav>
+
+    <section class="about-contact" id="about">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-container">
+
+            <!-- About Text -->
+            <div class="about-text">
+                <p>
+                    I am a passionate developer currently on my Full-Stack journey.
+                    I enjoy building interactive web experiences and constantly improving
+                    my frontend and backend skills.
+                </p>
+
+                <p>
+                    My goal is to build scalable applications and contribute to meaningful
+                    tech products in the future.
+                </p>
+            </div>
+
+            <!-- Feedback Card -->
+            <div class="feedback-card">
+                <h3>💡 Help Me Improve</h3>
+
+                <form id="feedbackForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="What should I improve?" required></textarea>
+                    <button type="submit">Send Feedback</button>
+                </form>
+
+                <p id="formMessage"></p>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <canvas id="starCanvas"></canvas>
+    <script src="about_script.js"></script>
+</body>
+
+</html>
